@@ -21,7 +21,7 @@
                 "open_issues": 99,
                 "owner": "thedjchi",
                 "repo": "Shizuku",
-                "stars": 7163,
+                "stars": 7181,
                 "topics": []
               },
               "first_seen": "2026-09-19T12:00:57.626Z"
@@ -38,11 +38,11 @@
                 "id": 1389873042,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:30:43Z",
-                "open_issues": 19,
+                "last_commit": "2026-12-01T21:28:36Z",
+                "open_issues": 23,
                 "owner": "rushiranpise",
                 "repo": "Shizuku-Next",
-                "stars": 2665,
+                "stars": 2728,
                 "topics": [
                   "noroot",
                   "root",
@@ -68,10 +68,10 @@
                 "language": "Kotlin",
                 "license": "MPL-2.0",
                 "last_commit": "2026-10-18T11:38:12Z",
-                "open_issues": 31,
+                "open_issues": 32,
                 "owner": "roro2239",
                 "repo": "Stellar",
-                "stars": 2021,
+                "stars": 2034,
                 "topics": []
               },
               "first_seen": "2026-09-19T12:00:57.626Z"
@@ -88,11 +88,11 @@
                 "id": 1165355092,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:24:51Z",
-                "open_issues": 59,
+                "last_commit": "2026-12-01T12:28:17Z",
+                "open_issues": 68,
                 "owner": "thejaustin",
                 "repo": "ShizukuPlus",
-                "stars": 1951,
+                "stars": 1959,
                 "topics": [
                   "adb",
                   "android",
@@ -119,10 +119,10 @@
                 "language": "Kotlin",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-30T19:04:30Z",
-                "open_issues": 3,
+                "open_issues": 5,
                 "owner": "HmnDev-Tech",
                 "repo": "shevery",
-                "stars": 1811,
+                "stars": 1825,
                 "topics": [
                   "adb",
                   "android17",
@@ -146,11 +146,11 @@
                 "id": 1360475803,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:55:30Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-01T21:41:50Z",
+                "open_issues": 7,
                 "owner": "d4rken-org",
                 "repo": "porter",
-                "stars": 357,
+                "stars": 364,
                 "topics": []
               },
               "first_seen": "2026-09-21T14:28:44.777Z"
@@ -167,11 +167,11 @@
                 "id": 1335559977,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T11:42:16Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-01T21:15:03Z",
+                "open_issues": 4,
                 "owner": "cr1437",
                 "repo": "Shizako",
-                "stars": 151,
+                "stars": 171,
                 "topics": [
                   "adb",
                   "android",
@@ -213,7 +213,7 @@
                 "open_issues": 0,
                 "owner": "xeonleonreal",
                 "repo": "Xhizuku",
-                "stars": 49,
+                "stars": 50,
                 "topics": [
                   "adb",
                   "android",
@@ -247,7 +247,7 @@
                 "open_issues": 221,
                 "owner": "AAswordman",
                 "repo": "Operit",
-                "stars": 9948,
+                "stars": 9975,
                 "topics": [
                   "agent",
                   "ai",
@@ -275,10 +275,10 @@
                 "language": "Swift",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-26T05:10:16Z",
-                "open_issues": 246,
+                "open_issues": 248,
                 "owner": "OpenMinis",
                 "repo": "OpenMinis",
-                "stars": 6380,
+                "stars": 6416,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -299,7 +299,7 @@
                 "open_issues": 38,
                 "owner": "Turbo1123",
                 "repo": "roubao",
-                "stars": 2429,
+                "stars": 2431,
                 "topics": [
                   "agent-harness",
                   "ai-agents",
@@ -341,7 +341,7 @@
                 "open_issues": 17,
                 "owner": "omnimind-ai",
                 "repo": "OmniBot",
-                "stars": 2171,
+                "stars": 2172,
                 "topics": [
                   "agent",
                   "ai",
@@ -372,7 +372,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-06-03T07:10:58Z",
-                "open_issues": 6,
+                "open_issues": 5,
                 "owner": "ZJU-REAL",
                 "repo": "ClawGUI",
                 "stars": 1378,
@@ -403,7 +403,7 @@
                 "open_issues": 34,
                 "owner": "JMAN730",
                 "repo": "opendroid",
-                "stars": 1325,
+                "stars": 1334,
                 "topics": [
                   "accessibility",
                   "ai-agent",
@@ -430,10 +430,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-28T12:47:47Z",
-                "open_issues": 13,
+                "open_issues": 12,
                 "owner": "Zhou-Shilin",
                 "repo": "Aether",
-                "stars": 791,
+                "stars": 795,
                 "topics": [
                   "aether",
                   "agent",
@@ -464,7 +464,7 @@
                 "open_issues": 12,
                 "owner": "iamr0s",
                 "repo": "Ruto-GLM",
-                "stars": 738,
+                "stars": 737,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -506,7 +506,7 @@
                 "open_issues": 31,
                 "owner": "niki914",
                 "repo": "zafiro",
-                "stars": 405,
+                "stars": 406,
                 "topics": [
                   "accessibility",
                   "agent",
@@ -569,7 +569,7 @@
                 "open_issues": 14,
                 "owner": "Sanuu7",
                 "repo": "AndroidHarness",
-                "stars": 280,
+                "stars": 290,
                 "topics": [
                   "agentic-ai",
                   "ai",
@@ -627,11 +627,11 @@
                 "id": 1449503656,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-29T13:05:33Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-02T03:50:16Z",
+                "open_issues": 3,
                 "owner": "kilolonion",
                 "repo": "agent-vscreen",
-                "stars": 210,
+                "stars": 214,
                 "topics": [
                   "ai-agent",
                   "android",
@@ -665,7 +665,7 @@
                 "open_issues": 0,
                 "owner": "guzhou079-arch",
                 "repo": "deepseek-harness-android",
-                "stars": 128,
+                "stars": 131,
                 "topics": [
                   "ai-agent",
                   "ai-tools",
@@ -703,7 +703,7 @@
                 "id": 1181918709,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T18:56:02Z",
+                "last_commit": "2026-12-02T00:07:24Z",
                 "open_issues": 17,
                 "owner": "thefalconry",
                 "repo": "talon",
@@ -808,7 +808,7 @@
                 "open_issues": 0,
                 "owner": "Joy-word",
                 "repo": "AutoXiaoer",
-                "stars": 36,
+                "stars": 37,
                 "topics": [
                   "ai-agent",
                   "android-agent",
@@ -877,7 +877,7 @@
                     "language": "Kotlin",
                     "license": "AGPL-3.0",
                     "last_commit": "2026-11-23T05:13:20Z",
-                    "open_issues": 50,
+                    "open_issues": 51,
                     "owner": "shihabal3amri",
                     "repo": "DiAuto",
                     "stars": 589,
@@ -899,11 +899,11 @@
                 "id": 1084806666,
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T12:58:29Z",
-                "open_issues": 66,
+                "last_commit": "2026-12-01T13:17:03Z",
+                "open_issues": 60,
                 "owner": "andreknieriem",
                 "repo": "open-headunit",
-                "stars": 3579,
+                "stars": 3596,
                 "topics": [
                   "android",
                   "androidauto",
@@ -925,10 +925,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T01:24:51Z",
-                "open_issues": 60,
+                "open_issues": 65,
                 "owner": "prototux",
                 "repo": "AARE",
-                "stars": 688,
+                "stars": 702,
                 "topics": []
               },
               "first_seen": "2026-10-31T13:48:20.913Z"
@@ -949,7 +949,7 @@
                 "open_issues": 7,
                 "owner": "GitMag",
                 "repo": "UnknownAuto",
-                "stars": 292,
+                "stars": 299,
                 "topics": []
               },
               "first_seen": "2026-10-31T13:48:20.913Z"
@@ -998,7 +998,7 @@
                 "open_issues": 9,
                 "owner": "mlm-games",
                 "repo": "flicky",
-                "stars": 488,
+                "stars": 489,
                 "topics": [
                   "android",
                   "androidtv",
@@ -1022,7 +1022,7 @@
                 "id": 1039486185,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T07:15:20Z",
+                "last_commit": "2026-12-02T04:30:11Z",
                 "open_issues": 1,
                 "owner": "mlm-games",
                 "repo": "Fluffy",
@@ -1047,7 +1047,7 @@
                 "open_issues": 4,
                 "owner": "Qutaiba-Khader",
                 "repo": "RecentAppsTV",
-                "stars": 61,
+                "stars": 62,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -1162,7 +1162,7 @@
                 "open_issues": 12,
                 "owner": "yume-chan",
                 "repo": "VolumeManager",
-                "stars": 632,
+                "stars": 634,
                 "topics": [
                   "adb",
                   "android",
@@ -1188,7 +1188,7 @@
                 "open_issues": 13,
                 "owner": "papergray",
                 "repo": "MicUp",
-                "stars": 224,
+                "stars": 226,
                 "topics": [
                   "android",
                   "audio-processing",
@@ -1237,7 +1237,7 @@
                 "open_issues": 1,
                 "owner": "qumolangmo",
                 "repo": "wecho",
-                "stars": 137,
+                "stars": 138,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -1411,7 +1411,7 @@
                 "language": "Kotlin",
                 "license": "MIT",
                 "last_commit": "2026-11-28T17:12:58Z",
-                "open_issues": 200,
+                "open_issues": 206,
                 "owner": "monarchsofchaos004-gif",
                 "repo": "splitaudio",
                 "stars": 24,
@@ -1510,7 +1510,7 @@
                 "open_issues": 329,
                 "owner": "SuperMonster003",
                 "repo": "AutoJs6",
-                "stars": 6717,
+                "stars": 6726,
                 "topics": [
                   "android",
                   "autojs",
@@ -1538,7 +1538,7 @@
                 "open_issues": 45,
                 "owner": "ChaoMixian",
                 "repo": "vFlow",
-                "stars": 1337,
+                "stars": 1339,
                 "topics": [
                   "android",
                   "automation",
@@ -1607,7 +1607,7 @@
                 "open_issues": 11,
                 "owner": "soul-99",
                 "repo": "SU_IMD",
-                "stars": 585,
+                "stars": 589,
                 "topics": []
               },
               "first_seen": "2026-09-08T12:15:30.396Z"
@@ -1654,8 +1654,8 @@
                 "id": 1304244881,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T10:44:27Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-01T08:16:35Z",
+                "open_issues": 1,
                 "owner": "JackRushante",
                 "repo": "argus",
                 "stars": 50,
@@ -1808,7 +1808,7 @@
                 "id": 1355569477,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T22:37:47Z",
+                "last_commit": "2026-12-01T16:05:14Z",
                 "open_issues": 1,
                 "owner": "Dvorinka",
                 "repo": "Nothing_Modes",
@@ -1840,7 +1840,7 @@
                 "open_issues": 23,
                 "owner": "kitsumed",
                 "repo": "ShizuCallRecorder",
-                "stars": 2221,
+                "stars": 2232,
                 "topics": [
                   "adb",
                   "android",
@@ -1871,7 +1871,7 @@
                 "open_issues": 12,
                 "owner": "lukeaschenbrenner",
                 "repo": "TxtNet-Browser",
-                "stars": 1539,
+                "stars": 1540,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -1892,7 +1892,7 @@
                 "open_issues": 17,
                 "owner": "kmod-midori",
                 "repo": "CatShare",
-                "stars": 774,
+                "stars": 776,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -1944,7 +1944,7 @@
                 "open_issues": 12,
                 "owner": "Aliucord",
                 "repo": "Manager",
-                "stars": 735,
+                "stars": 736,
                 "topics": [
                   "android",
                   "compose",
@@ -1967,11 +1967,11 @@
                 "id": 771514632,
                 "language": "Dart",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T15:47:42Z",
+                "last_commit": "2026-12-01T09:52:58Z",
                 "open_issues": 13,
                 "owner": "aa2013",
                 "repo": "ClipShare",
-                "stars": 356,
+                "stars": 357,
                 "topics": [
                   "android",
                   "clipboard",
@@ -1985,6 +1985,37 @@
                 ]
               },
               "first_seen": "2026-09-22T12:47:15.160Z"
+            },
+            {
+              "node_type": "item",
+              "title": "GhostMode",
+              "description": "Makes the phone appear unavailable for incoming calls while keeping LTE/5G data active",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Turn your Android device 'unavailable' for incoming calls while keeping LTE/5G mobile data fully working. Supports Shizuku & Root.",
+                "homepage": null,
+                "id": 1337488144,
+                "language": "Kotlin",
+                "license": "Apache-2.0",
+                "last_commit": "2026-12-01T21:52:42Z",
+                "open_issues": 7,
+                "owner": "Foxlape",
+                "repo": "GhostMode",
+                "stars": 228,
+                "topics": [
+                  "android",
+                  "jetpack-compose",
+                  "kernelsu",
+                  "kotlin",
+                  "lte",
+                  "magisk",
+                  "root",
+                  "shizuku",
+                  "volte"
+                ]
+              },
+              "first_seen": "2026-09-11T12:19:22.549Z"
             },
             {
               "node_type": "item",
@@ -2002,7 +2033,7 @@
                 "open_issues": 6,
                 "owner": "zacharee",
                 "repo": "MastodonRedirect",
-                "stars": 203,
+                "stars": 204,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2045,41 +2076,10 @@
                 "open_issues": 6,
                 "owner": "zacharee",
                 "repo": "MastodonRedirect",
-                "stars": 203,
+                "stars": 204,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
-            },
-            {
-              "node_type": "item",
-              "title": "GhostMode",
-              "description": "Makes the phone appear unavailable for incoming calls while keeping LTE/5G data active",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Turn your Android device 'unavailable' for incoming calls while keeping LTE/5G mobile data fully working. Supports Shizuku & Root.",
-                "homepage": null,
-                "id": 1337488144,
-                "language": "Kotlin",
-                "license": "Apache-2.0",
-                "last_commit": "2026-11-29T20:58:14Z",
-                "open_issues": 3,
-                "owner": "Foxlape",
-                "repo": "GhostMode",
-                "stars": 170,
-                "topics": [
-                  "android",
-                  "jetpack-compose",
-                  "kernelsu",
-                  "kotlin",
-                  "lte",
-                  "magisk",
-                  "root",
-                  "shizuku",
-                  "volte"
-                ]
-              },
-              "first_seen": "2026-09-11T12:19:22.549Z"
             },
             {
               "node_type": "item",
@@ -2118,7 +2118,7 @@
                 "open_issues": 3,
                 "owner": "sparkcyf",
                 "repo": "android-voice-sip-agent",
-                "stars": 53,
+                "stars": 55,
                 "topics": []
               },
               "first_seen": "2026-11-29T16:27:20.805Z"
@@ -2184,11 +2184,11 @@
                 "id": 1109834595,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-30T15:09:40Z",
-                "open_issues": 246,
+                "last_commit": "2026-12-02T01:41:06Z",
+                "open_issues": 232,
                 "owner": "sameerasw",
                 "repo": "essentials",
-                "stars": 4078,
+                "stars": 4088,
                 "topics": [
                   "android",
                   "google-pixel",
@@ -2218,7 +2218,7 @@
                 "open_issues": 16,
                 "owner": "KieronQuinn",
                 "repo": "TapTap",
-                "stars": 4069,
+                "stars": 4070,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2239,7 +2239,7 @@
                 "open_issues": 33,
                 "owner": "legendsayantan",
                 "repo": "ShizuTools",
-                "stars": 2701,
+                "stars": 2706,
                 "topics": [
                   "adb",
                   "android",
@@ -2278,7 +2278,7 @@
                 "open_issues": 1,
                 "owner": "Mahmud0808",
                 "repo": "ColorBlendr",
-                "stars": 2663,
+                "stars": 2662,
                 "topics": [
                   "accent-color",
                   "color-scheme",
@@ -2326,7 +2326,7 @@
                 "open_issues": 87,
                 "owner": "LinkSheet",
                 "repo": "LinkSheet",
-                "stars": 2190,
+                "stars": 2194,
                 "topics": [
                   "android",
                   "browser",
@@ -2353,7 +2353,7 @@
                 "open_issues": 72,
                 "owner": "zacharee",
                 "repo": "Tweaker",
-                "stars": 1787,
+                "stars": 1786,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2374,7 +2374,7 @@
                 "open_issues": 44,
                 "owner": "axel358",
                 "repo": "smartdock",
-                "stars": 1497,
+                "stars": 1498,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2395,7 +2395,7 @@
                 "open_issues": 11,
                 "owner": "WSTxda",
                 "repo": "SwitchAI",
-                "stars": 1484,
+                "stars": 1486,
                 "topics": [
                   "ai",
                   "android",
@@ -2435,7 +2435,7 @@
                 "open_issues": 217,
                 "owner": "farmerbb",
                 "repo": "Taskbar",
-                "stars": 1319,
+                "stars": 1320,
                 "topics": [
                   "android",
                   "freeform-windows",
@@ -2577,7 +2577,7 @@
                 "open_issues": 29,
                 "owner": "nullbytepl",
                 "repo": "CarrierVanityName",
-                "stars": 698,
+                "stars": 699,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2598,7 +2598,7 @@
                 "open_issues": 8,
                 "owner": "mrYouki",
                 "repo": "YoukiDex-Android-Desktop",
-                "stars": 613,
+                "stars": 614,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2616,10 +2616,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-27T09:45:38Z",
-                "open_issues": 78,
+                "open_issues": 80,
                 "owner": "agupta07505",
                 "repo": "SmartIsland",
-                "stars": 596,
+                "stars": 603,
                 "topics": [
                   "android",
                   "app-development",
@@ -2647,11 +2647,11 @@
                 "id": 262360174,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-29T16:33:33Z",
+                "last_commit": "2026-12-02T02:21:45Z",
                 "open_issues": 6,
                 "owner": "zacharee",
                 "repo": "LockscreenWidgets",
-                "stars": 594,
+                "stars": 597,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2672,7 +2672,7 @@
                 "open_issues": 0,
                 "owner": "palincat",
                 "repo": "gama",
-                "stars": 474,
+                "stars": 478,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2693,7 +2693,7 @@
                 "open_issues": 35,
                 "owner": "Imtiaz-Official",
                 "repo": "Smart-Edge",
-                "stars": 468,
+                "stars": 471,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2710,11 +2710,11 @@
                 "id": 1103328952,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:16:26Z",
-                "open_issues": 50,
+                "last_commit": "2026-12-01T18:29:01Z",
+                "open_issues": 36,
                 "owner": "D4vidDf",
                 "repo": "HyperBridge",
-                "stars": 460,
+                "stars": 463,
                 "topics": [
                   "android",
                   "hyper-island",
@@ -2743,7 +2743,7 @@
                 "open_issues": 12,
                 "owner": "Katsuyamaki",
                 "repo": "DroidOS",
-                "stars": 433,
+                "stars": 434,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -2760,11 +2760,11 @@
                 "id": 1281898617,
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T17:05:03Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-02T04:27:16Z",
+                "open_issues": 7,
                 "owner": "qpst4",
                 "repo": "XGesture",
-                "stars": 400,
+                "stars": 402,
                 "topics": [
                   "accessibility",
                   "accessibility-service",
@@ -2802,11 +2802,11 @@
                 "id": 1104767780,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T16:03:07Z",
+                "last_commit": "2026-12-01T16:32:20Z",
                 "open_issues": 17,
                 "owner": "Elnix90",
                 "repo": "Dragon-Launcher",
-                "stars": 355,
+                "stars": 356,
                 "topics": [
                   "android",
                   "android-app",
@@ -2832,11 +2832,11 @@
                 "id": 879389086,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T17:05:06Z",
+                "last_commit": "2026-11-30T23:33:37Z",
                 "open_issues": 7,
                 "owner": "xLexip",
                 "repo": "Adaptive-Theme",
-                "stars": 335,
+                "stars": 338,
                 "topics": [
                   "adaptive-theme",
                   "android",
@@ -2874,11 +2874,11 @@
                 "id": 1309893036,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T14:25:20Z",
-                "open_issues": 33,
+                "last_commit": "2026-12-01T12:06:14Z",
+                "open_issues": 30,
                 "owner": "EvanKoe",
                 "repo": "expressive-cutout",
-                "stars": 293,
+                "stars": 295,
                 "topics": [
                   "andoid",
                   "andoid-app",
@@ -2914,7 +2914,7 @@
                 "open_issues": 31,
                 "owner": "CATCHINGL",
                 "repo": "O.status",
-                "stars": 265,
+                "stars": 266,
                 "topics": [
                   "android",
                   "android-app",
@@ -2940,11 +2940,11 @@
                 "id": 1143420343,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T16:58:39Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-01T16:14:42Z",
+                "open_issues": 7,
                 "owner": "FrancoGiudans",
                 "repo": "Capsulyric",
-                "stars": 226,
+                "stars": 227,
                 "topics": []
               },
               "first_seen": "2026-09-08T12:15:30.396Z"
@@ -2965,7 +2965,7 @@
                 "open_issues": 27,
                 "owner": "Velocity081",
                 "repo": "droidtools",
-                "stars": 216,
+                "stars": 225,
                 "topics": []
               },
               "first_seen": "2026-10-31T13:48:20.913Z"
@@ -2986,7 +2986,7 @@
                 "open_issues": 5,
                 "owner": "jcx396905-gif",
                 "repo": "DuoFold-Android",
-                "stars": 212,
+                "stars": 213,
                 "topics": []
               },
               "first_seen": "2026-09-19T12:00:57.626Z"
@@ -3046,10 +3046,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T07:53:56Z",
-                "open_issues": 3,
+                "open_issues": 2,
                 "owner": "AhmetCanArslan",
                 "repo": "CustomAnimator",
-                "stars": 148,
+                "stars": 149,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -3100,8 +3100,8 @@
                 "id": 1101759347,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-29T21:52:57Z",
-                "open_issues": 5,
+                "last_commit": "2026-12-02T03:42:07Z",
+                "open_issues": 8,
                 "owner": "BrianJr03",
                 "repo": "Jarngreipr",
                 "stars": 121,
@@ -3215,6 +3215,31 @@
             },
             {
               "node_type": "item",
+              "title": "SetEditPlus",
+              "description": "✨ - Editor for Android System/Secure/Global settings tables with Shizuku/Root modes, change tracking and boot persistence.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Clean, fast, and current setedit implementation.",
+                "homepage": null,
+                "id": 1265859987,
+                "language": "Kotlin",
+                "license": "MIT",
+                "last_commit": "2026-11-30T18:38:42Z",
+                "open_issues": 0,
+                "owner": "kerneldroid",
+                "repo": "SetEditPlus",
+                "stars": 78,
+                "topics": [
+                  "adb",
+                  "setedit",
+                  "shell"
+                ]
+              },
+              "first_seen": "2026-09-11T12:19:22.549Z"
+            },
+            {
+              "node_type": "item",
               "title": "MultiLocale",
               "description": "A simple app that enables you to add additional (or \"unsupported\") languages to your device's locale settings, if the OEM (Xiaomi) doesn't let you",
               "children": [],
@@ -3233,31 +3258,6 @@
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
-            },
-            {
-              "node_type": "item",
-              "title": "SetEditPlus",
-              "description": "✨ - Editor for Android System/Secure/Global settings tables with Shizuku/Root modes, change tracking and boot persistence.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Clean, fast, and current setedit implementation.",
-                "homepage": null,
-                "id": 1265859987,
-                "language": "Kotlin",
-                "license": "MIT",
-                "last_commit": "2026-11-30T18:38:42Z",
-                "open_issues": 0,
-                "owner": "kerneldroid",
-                "repo": "SetEditPlus",
-                "stars": 76,
-                "topics": [
-                  "adb",
-                  "setedit",
-                  "shell"
-                ]
-              },
-              "first_seen": "2026-09-11T12:19:22.549Z"
             },
             {
               "node_type": "item",
@@ -3381,7 +3381,7 @@
                 "open_issues": 8,
                 "owner": "thejaustin",
                 "repo": "SuperShade",
-                "stars": 41,
+                "stars": 42,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -3409,7 +3409,7 @@
                 "open_issues": 7,
                 "owner": "sachinmandawi",
                 "repo": "CleanBar",
-                "stars": 40,
+                "stars": 41,
                 "topics": [
                   "android",
                   "immersive-mode",
@@ -3422,33 +3422,6 @@
                 ]
               },
               "first_seen": "2026-09-08T12:15:30.396Z"
-            },
-            {
-              "node_type": "item",
-              "title": "EdgeGesture",
-              "description": "Edge-gesture app built on accessibility plus Shizuku: edge swipes, back-tap, floating music and task panels, freeform and app-kill actions.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Edge Gestures – Alternatives to Android System Gestures",
-                "homepage": null,
-                "id": 1247720809,
-                "language": "Kotlin",
-                "license": "AGPL-3.0",
-                "last_commit": "2026-11-22T23:59:36Z",
-                "open_issues": 1,
-                "owner": "Evilgodxu",
-                "repo": "EdgeGesture",
-                "stars": 34,
-                "topics": [
-                  "android",
-                  "android-app",
-                  "edge-gesture",
-                  "kotlin",
-                  "kotlin-android"
-                ]
-              },
-              "first_seen": "2026-10-02T14:02:42.914Z"
             },
             {
               "node_type": "item",
@@ -3466,7 +3439,7 @@
                 "open_issues": 0,
                 "owner": "SBFlabs",
                 "repo": "Lightspeed",
-                "stars": 33,
+                "stars": 35,
                 "topics": [
                   "accessibility-service",
                   "android",
@@ -3481,6 +3454,54 @@
                 ]
               },
               "first_seen": "2026-10-04T13:23:53.778Z"
+            },
+            {
+              "node_type": "item",
+              "title": "EdgeGesture",
+              "description": "Edge-gesture app built on accessibility plus Shizuku: edge swipes, back-tap, floating music and task panels, freeform and app-kill actions.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Edge Gestures – Alternatives to Android System Gestures",
+                "homepage": null,
+                "id": 1247720809,
+                "language": "Kotlin",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-12-01T23:04:03Z",
+                "open_issues": 1,
+                "owner": "Evilgodxu",
+                "repo": "EdgeGesture",
+                "stars": 34,
+                "topics": [
+                  "android",
+                  "android-app",
+                  "edge-gesture",
+                  "kotlin",
+                  "kotlin-android"
+                ]
+              },
+              "first_seen": "2026-10-02T14:02:42.914Z"
+            },
+            {
+              "node_type": "item",
+              "title": "GSplit",
+              "description": "✨ - Split-screen and freeform multi-window presets with scheduling, boot autostart and overlays; an optional Shizuku ADB shell configures splits.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Freeform Split Screen",
+                "homepage": null,
+                "id": 1156336036,
+                "language": "Kotlin",
+                "license": null,
+                "last_commit": "2026-11-07T07:43:37Z",
+                "open_issues": 2,
+                "owner": "Salat39",
+                "repo": "GSplit",
+                "stars": 32,
+                "topics": []
+              },
+              "first_seen": "2026-10-02T14:02:42.914Z"
             },
             {
               "node_type": "item",
@@ -3512,27 +3533,6 @@
             },
             {
               "node_type": "item",
-              "title": "GSplit",
-              "description": "✨ - Split-screen and freeform multi-window presets with scheduling, boot autostart and overlays; an optional Shizuku ADB shell configures splits.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Freeform Split Screen",
-                "homepage": null,
-                "id": 1156336036,
-                "language": "Kotlin",
-                "license": null,
-                "last_commit": "2026-11-07T07:43:37Z",
-                "open_issues": 2,
-                "owner": "Salat39",
-                "repo": "GSplit",
-                "stars": 31,
-                "topics": []
-              },
-              "first_seen": "2026-10-02T14:02:42.914Z"
-            },
-            {
-              "node_type": "item",
               "title": "SysReadout-Launcher",
               "description": "Terminal-style launcher that turns the home screen into a live system monitor with pinned status rows, process/connection/DNS tables and an event log, reading system data through Shizuku.",
               "children": [],
@@ -3543,8 +3543,8 @@
                 "id": 1385967867,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T17:18:47Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T12:01:33Z",
+                "open_issues": 0,
                 "owner": "AndSni",
                 "repo": "SysReadout-Launcher",
                 "stars": 30,
@@ -3752,7 +3752,7 @@
                 "open_issues": 19,
                 "owner": "LibChecker",
                 "repo": "LibChecker",
-                "stars": 7386,
+                "stars": 7388,
                 "topics": [
                   "android",
                   "f-droid",
@@ -3778,7 +3778,7 @@
                 "open_issues": 130,
                 "owner": "VegaBobo",
                 "repo": "DSU-Sideloader",
-                "stars": 2394,
+                "stars": 2397,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -3796,10 +3796,10 @@
                 "language": "Java",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-08T22:45:03Z",
-                "open_issues": 354,
+                "open_issues": 355,
                 "owner": "AndroidCSOfficial",
                 "repo": "android-code-studio",
-                "stars": 1496,
+                "stars": 1501,
                 "topics": [
                   "android",
                   "android-application",
@@ -3828,7 +3828,7 @@
                 "open_issues": 15,
                 "owner": "sdex",
                 "repo": "ActivityManager",
-                "stars": 1427,
+                "stars": 1429,
                 "topics": [
                   "android",
                   "android-app",
@@ -3989,10 +3989,10 @@
                 "language": "Kotlin",
                 "license": "MIT",
                 "last_commit": "2026-11-21T19:47:36Z",
-                "open_issues": 11,
+                "open_issues": 12,
                 "owner": "MaheshSharan",
                 "repo": "FrameX-Android",
-                "stars": 230,
+                "stars": 232,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -4013,7 +4013,7 @@
                 "open_issues": 4,
                 "owner": "Endda",
                 "repo": "80bee-app",
-                "stars": 127,
+                "stars": 128,
                 "topics": [
                   "android",
                   "android-app",
@@ -4055,8 +4055,8 @@
                 "id": 1384690845,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T14:50:36Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-01T15:48:19Z",
+                "open_issues": 2,
                 "owner": "wxxsfxyzm",
                 "repo": "IntentX",
                 "stars": 84,
@@ -4080,7 +4080,7 @@
                 "open_issues": 5,
                 "owner": "rdevz-ph",
                 "repo": "FPS-Meter-Android",
-                "stars": 69,
+                "stars": 72,
                 "topics": [
                   "fps-monitor-overlay",
                   "game-helper",
@@ -4153,10 +4153,10 @@
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-13T15:37:46Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "eatenlamp",
                 "repo": "adbcaptain",
-                "stars": 61,
+                "stars": 62,
                 "topics": [
                   "adb",
                   "adb-shell",
@@ -4210,6 +4210,27 @@
             },
             {
               "node_type": "item",
+              "title": "debuggable-app-data-backup",
+              "description": "Backup/restore private app data of debuggable apps using Shizuku",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Backup/restore private app data of debuggable apps using Shizuku",
+                "homepage": null,
+                "id": 1149299570,
+                "language": "Kotlin",
+                "license": "GPL-3.0",
+                "last_commit": "2026-02-04T06:05:55Z",
+                "open_issues": 3,
+                "owner": "timschneeb",
+                "repo": "debuggable-app-data-backup",
+                "stars": 47,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T19:33:53.920Z"
+            },
+            {
+              "node_type": "item",
               "title": "ManageSensors",
               "description": "Utilizes Shizuku to call AppOps APIs for fine-grained app permission control",
               "children": [],
@@ -4231,27 +4252,6 @@
             },
             {
               "node_type": "item",
-              "title": "debuggable-app-data-backup",
-              "description": "Backup/restore private app data of debuggable apps using Shizuku",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Backup/restore private app data of debuggable apps using Shizuku",
-                "homepage": null,
-                "id": 1149299570,
-                "language": "Kotlin",
-                "license": "GPL-3.0",
-                "last_commit": "2026-02-04T06:05:55Z",
-                "open_issues": 2,
-                "owner": "timschneeb",
-                "repo": "debuggable-app-data-backup",
-                "stars": 45,
-                "topics": []
-              },
-              "first_seen": "2026-08-28T19:33:53.920Z"
-            },
-            {
-              "node_type": "item",
               "title": "LogSleuth",
               "description": "Powerful root-free logcat viewer and embeddable logging SDK with live streaming, search, filters, crash/ANR detection and session replay.",
               "children": [],
@@ -4262,7 +4262,7 @@
                 "id": 1359996551,
                 "language": "Kotlin",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T04:03:21Z",
+                "last_commit": "2026-12-01T10:51:38Z",
                 "open_issues": 0,
                 "owner": "shiaho777",
                 "repo": "LogSleuth",
@@ -4381,11 +4381,11 @@
                 "id": 625818604,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T23:51:28Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T21:29:38Z",
+                "open_issues": 1,
                 "owner": "iamr0s",
                 "repo": "Dhizuku",
-                "stars": 4442,
+                "stars": 4499,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -4411,7 +4411,7 @@
                     "open_issues": 1,
                     "owner": "MrRare2",
                     "repo": "MDPC",
-                    "stars": 140,
+                    "stars": 142,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:33:53.920Z"
@@ -4428,7 +4428,7 @@
                 "open_issues": 13,
                 "owner": "BinTianqi",
                 "repo": "OwnDroid",
-                "stars": 1509,
+                "stars": 1515,
                 "topics": [
                   "android",
                   "device-owner",
@@ -4453,7 +4453,7 @@
                 "open_issues": 3,
                 "owner": "nktnet1",
                 "repo": "webview-kiosk",
-                "stars": 322,
+                "stars": 323,
                 "topics": [
                   "android",
                   "browser",
@@ -4495,7 +4495,7 @@
                 "open_issues": 6,
                 "owner": "Stem0794",
                 "repo": "harbor",
-                "stars": 77,
+                "stars": 78,
                 "topics": [
                   "android",
                   "device-policy",
@@ -4561,7 +4561,7 @@
                 "open_issues": 26,
                 "owner": "NarYuki",
                 "repo": "Dextop",
-                "stars": 1260,
+                "stars": 1266,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -4582,7 +4582,7 @@
                 "open_issues": 61,
                 "owner": "farmerbb",
                 "repo": "SecondScreen",
-                "stars": 532,
+                "stars": 533,
                 "topics": [
                   "android",
                   "root",
@@ -4603,11 +4603,11 @@
                 "id": 1295570642,
                 "language": "Java",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T22:17:40Z",
+                "last_commit": "2026-12-02T04:05:05Z",
                 "open_issues": 15,
                 "owner": "mekhontsev",
                 "repo": "magicdesk",
-                "stars": 257,
+                "stars": 258,
                 "topics": [
                   "android",
                   "android-desktop",
@@ -4691,7 +4691,7 @@
                 "open_issues": 6,
                 "owner": "C10udburst",
                 "repo": "Grayscaler",
-                "stars": 173,
+                "stars": 174,
                 "topics": [
                   "android-app",
                   "android-compose",
@@ -4741,7 +4741,7 @@
                 "open_issues": 10,
                 "owner": "mahmutaunal",
                 "repo": "Adaptive-Hz",
-                "stars": 109,
+                "stars": 110,
                 "topics": [
                   "accessibility-service",
                   "adaptive-hz",
@@ -4800,8 +4800,8 @@
                 "id": 1217894636,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-30T18:04:24Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-01T18:59:35Z",
+                "open_issues": 5,
                 "owner": "faded-penguin021",
                 "repo": "Tideo-Auto-Brightness",
                 "stars": 60,
@@ -4940,8 +4940,8 @@
                 "id": 1466102073,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-28T10:33:39Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-01T00:54:33Z",
+                "open_issues": 0,
                 "owner": "neveSZ",
                 "repo": "onehz",
                 "stars": 8,
@@ -4989,11 +4989,11 @@
                     "id": 251197117,
                     "language": "Kotlin",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-13T21:43:22Z",
-                    "open_issues": 316,
+                    "last_commit": "2026-12-02T04:42:00Z",
+                    "open_issues": 314,
                     "owner": "jobobby04",
                     "repo": "TachiyomiSY",
-                    "stars": 4226,
+                    "stars": 4225,
                     "topics": [
                       "android",
                       "hacktoberfest",
@@ -5013,11 +5013,11 @@
                 "id": 743704912,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T11:51:26Z",
-                "open_issues": 788,
+                "last_commit": "2026-12-01T20:18:55Z",
+                "open_issues": 789,
                 "owner": "mihonapp",
                 "repo": "mihon",
-                "stars": 25800,
+                "stars": 25831,
                 "topics": [
                   "android",
                   "kotlin",
@@ -5048,7 +5048,7 @@
                 "open_issues": 385,
                 "owner": "aniyomiorg",
                 "repo": "aniyomi",
-                "stars": 7918,
+                "stars": 7919,
                 "topics": [
                   "android",
                   "anime",
@@ -5073,7 +5073,7 @@
                 "open_issues": 6,
                 "owner": "molihuan",
                 "repo": "hlbmerge_flutter",
-                "stars": 463,
+                "stars": 465,
                 "topics": [
                   "bilibili",
                   "bilibili-downloader",
@@ -5129,7 +5129,7 @@
                 "open_issues": 5,
                 "owner": "coldMEW",
                 "repo": "Hush",
-                "stars": 251,
+                "stars": 255,
                 "topics": [
                   "adblock",
                   "android",
@@ -5153,8 +5153,8 @@
                 "id": 1158667308,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T20:19:43Z",
-                "open_issues": 103,
+                "last_commit": "2026-12-01T17:11:45Z",
+                "open_issues": 131,
                 "owner": "astrovm",
                 "repo": "crosstune",
                 "stars": 11,
@@ -5198,7 +5198,7 @@
                 "open_issues": 632,
                 "owner": "zhanghai",
                 "repo": "MaterialFiles",
-                "stars": 9590,
+                "stars": 9604,
                 "topics": [
                   "android",
                   "android-application",
@@ -5222,11 +5222,11 @@
                 "id": 568329126,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T13:50:45Z",
-                "open_issues": 26,
+                "last_commit": "2026-12-01T23:18:23Z",
+                "open_issues": 25,
                 "owner": "d4rken-org",
                 "repo": "sdmaid-se",
-                "stars": 8326,
+                "stars": 8343,
                 "topics": [
                   "android",
                   "cleaner",
@@ -5250,11 +5250,11 @@
                 "id": 418086942,
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T16:15:06Z",
-                "open_issues": 72,
+                "last_commit": "2026-12-01T14:17:18Z",
+                "open_issues": 73,
                 "owner": "plainhub",
                 "repo": "plain-app",
-                "stars": 7319,
+                "stars": 7322,
                 "topics": [
                   "android",
                   "android-app",
@@ -5301,7 +5301,7 @@
                     "open_issues": 0,
                     "owner": "ZENINXOP",
                     "repo": "Hexora",
-                    "stars": 36,
+                    "stars": 38,
                     "topics": []
                   },
                   "first_seen": "2026-10-14T13:00:36.295Z"
@@ -5315,10 +5315,10 @@
                 "language": "Java",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T15:54:46Z",
-                "open_issues": 17,
+                "open_issues": 19,
                 "owner": "AbdurazaaqMohammed",
                 "repo": "MP-Manager",
-                "stars": 741,
+                "stars": 759,
                 "topics": [
                   "android-filemanager",
                   "apk",
@@ -5347,10 +5347,10 @@
                     "language": "Dart",
                     "license": "GPL-3.0",
                     "last_commit": "2026-11-30T16:42:33Z",
-                    "open_issues": 24,
+                    "open_issues": 25,
                     "owner": "l930203811",
                     "repo": "ZenFile",
-                    "stars": 221,
+                    "stars": 223,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:33:53.920Z"
@@ -5367,7 +5367,7 @@
                 "open_issues": 61,
                 "owner": "Senzme",
                 "repo": "NFile",
-                "stars": 459,
+                "stars": 458,
                 "topics": [
                   "android",
                   "android-app",
@@ -5391,11 +5391,11 @@
                 "id": 1182326728,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T19:35:39Z",
+                "last_commit": "2026-12-02T04:45:27Z",
                 "open_issues": 10,
                 "owner": "AlanHuang99",
                 "repo": "Voyager",
-                "stars": 241,
+                "stars": 242,
                 "topics": []
               },
               "first_seen": "2026-10-31T13:48:20.913Z"
@@ -5412,7 +5412,7 @@
                 "id": 1039486185,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T07:15:20Z",
+                "last_commit": "2026-12-02T04:30:11Z",
                 "open_issues": 1,
                 "owner": "mlm-games",
                 "repo": "Fluffy",
@@ -5454,11 +5454,11 @@
                 "id": 1359971166,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T05:25:57Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-01T05:38:14Z",
+                "open_issues": 22,
                 "owner": "dev2ex",
                 "repo": "twig",
-                "stars": 193,
+                "stars": 196,
                 "topics": [
                   "android",
                   "archive",
@@ -5481,27 +5481,6 @@
             },
             {
               "node_type": "item",
-              "title": "RippleFiles",
-              "description": "Expressive Material file manager with local and cloud storage plus Shizuku-gated Android/data access.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1324919741,
-                "language": "Kotlin",
-                "license": "MIT",
-                "last_commit": "2026-11-17T15:32:24Z",
-                "open_issues": 2,
-                "owner": "GokulSB",
-                "repo": "RippleFiles-FileManager",
-                "stars": 161,
-                "topics": []
-              },
-              "first_seen": "2026-09-11T12:19:22.549Z"
-            },
-            {
-              "node_type": "item",
               "title": "Butler",
               "description": "💰 - Fast, private file explorer for power users with tabs, trash bin, regex search, app manager, and root/Shizuku support",
               "children": [],
@@ -5516,7 +5495,7 @@
                 "open_issues": 7,
                 "owner": "d4rken-org",
                 "repo": "butler",
-                "stars": 160,
+                "stars": 163,
                 "topics": [
                   "android",
                   "file-explorer",
@@ -5525,6 +5504,27 @@
                 ]
               },
               "first_seen": "2026-09-08T12:15:30.396Z"
+            },
+            {
+              "node_type": "item",
+              "title": "RippleFiles",
+              "description": "Expressive Material file manager with local and cloud storage plus Shizuku-gated Android/data access.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1324919741,
+                "language": "Kotlin",
+                "license": "MIT",
+                "last_commit": "2026-11-17T15:32:24Z",
+                "open_issues": 2,
+                "owner": "GokulSB",
+                "repo": "RippleFiles-FileManager",
+                "stars": 162,
+                "topics": []
+              },
+              "first_seen": "2026-09-11T12:19:22.549Z"
             },
             {
               "node_type": "item",
@@ -5538,11 +5538,11 @@
                 "id": 1298367827,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T09:08:58Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T13:13:30Z",
+                "open_issues": 2,
                 "owner": "Local1stDotApp",
                 "repo": "XFiles",
-                "stars": 86,
+                "stars": 97,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -5601,11 +5601,11 @@
                 "id": 1342453801,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T15:46:36Z",
-                "open_issues": 1,
+                "last_commit": "2026-12-01T14:52:23Z",
+                "open_issues": 2,
                 "owner": "BugeStudioTeam",
                 "repo": "Buge-Files",
-                "stars": 63,
+                "stars": 64,
                 "topics": [
                   "android",
                   "android-application",
@@ -5634,10 +5634,10 @@
                 "language": "Kotlin",
                 "license": "MIT",
                 "last_commit": "2026-09-26T18:30:39Z",
-                "open_issues": 4,
+                "open_issues": 6,
                 "owner": "SysAdminDoc",
                 "repo": "FileExplorer",
-                "stars": 63,
+                "stars": 64,
                 "topics": [
                   "android",
                   "android-app",
@@ -5679,7 +5679,7 @@
                 "open_issues": 3,
                 "owner": "kamren-zirger",
                 "repo": "sync-to-android-data",
-                "stars": 55,
+                "stars": 56,
                 "topics": []
               },
               "first_seen": "2026-09-11T12:19:22.549Z"
@@ -5700,7 +5700,7 @@
                 "open_issues": 2,
                 "owner": "NarayanChetri",
                 "repo": "ROSE",
-                "stars": 39,
+                "stars": 40,
                 "topics": []
               },
               "first_seen": "2026-09-11T12:19:22.549Z"
@@ -5742,7 +5742,7 @@
                 "open_issues": 0,
                 "owner": "sysrv64",
                 "repo": "KArchiver",
-                "stars": 28,
+                "stars": 29,
                 "topics": [
                   "android",
                   "file-manager",
@@ -5835,11 +5835,11 @@
                 "id": 1154094924,
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T12:26:47Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-02T02:36:42Z",
+                "open_issues": 21,
                 "owner": "Aliothmoon",
                 "repo": "MAA-Meow",
-                "stars": 1953,
+                "stars": 1956,
                 "topics": []
               },
               "first_seen": "2026-09-08T12:15:30.396Z"
@@ -5892,34 +5892,6 @@
             },
             {
               "node_type": "item",
-              "title": "BDroid_X",
-              "description": "Browndust II Mod manager",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "PC-free Browndust II Mod manager for Android",
-                "homepage": null,
-                "id": 1067795575,
-                "language": "JavaScript",
-                "license": "MIT",
-                "last_commit": "2026-11-28T05:17:02Z",
-                "open_issues": 1,
-                "owner": "Ark-Repoleved",
-                "repo": "BDroid_X",
-                "stars": 100,
-                "topics": [
-                  "2",
-                  "bd2",
-                  "brown",
-                  "brown-dust-2",
-                  "browndust2",
-                  "dust"
-                ]
-              },
-              "first_seen": "2026-08-28T19:33:53.920Z"
-            },
-            {
-              "node_type": "item",
               "title": "AimBuddy",
               "description": "On-device aim assistant for Android games: real-time screen capture, object detection and target-tracking overlays; optional assisted input through Shizuku injectInputEvent.",
               "children": [],
@@ -5930,11 +5902,11 @@
                 "id": 1182972202,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-07T06:30:29Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-01T21:21:04Z",
+                "open_issues": 8,
                 "owner": "1337Xcode",
                 "repo": "aimbuddy",
-                "stars": 98,
+                "stars": 101,
                 "topics": [
                   "ai",
                   "ai-aim-assistant",
@@ -5950,6 +5922,34 @@
                 ]
               },
               "first_seen": "2026-10-02T14:02:42.914Z"
+            },
+            {
+              "node_type": "item",
+              "title": "BDroid_X",
+              "description": "Browndust II Mod manager",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "PC-free Browndust II Mod manager for Android",
+                "homepage": null,
+                "id": 1067795575,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-01T12:58:05Z",
+                "open_issues": 1,
+                "owner": "Ark-Repoleved",
+                "repo": "BDroid_X",
+                "stars": 100,
+                "topics": [
+                  "2",
+                  "bd2",
+                  "brown",
+                  "brown-dust-2",
+                  "browndust2",
+                  "dust"
+                ]
+              },
+              "first_seen": "2026-08-28T19:33:53.920Z"
             },
             {
               "node_type": "item",
@@ -6150,11 +6150,11 @@
                 "id": 1131626129,
                 "language": "C",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T16:49:10Z",
+                "last_commit": "2026-12-01T16:33:25Z",
                 "open_issues": 1,
                 "owner": "yinghuajimew",
                 "repo": "Nibnya",
-                "stars": 30,
+                "stars": 31,
                 "topics": [
                   "bedrock",
                   "bedrock-edition",
@@ -6172,6 +6172,38 @@
             },
             {
               "node_type": "item",
+              "title": "WaffleBoost",
+              "description": "Free, open-source ADB game booster: 27 tweaks over wireless debugging, reverted when you stop playing. Optional Shizuku fallback (not yet tested on device).",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Free, open-source game booster for Android. No root, no PC, no ads. Runs ADB performance tweaks over wireless debugging and reverts them when you stop playing.",
+                "homepage": null,
+                "id": 1452715094,
+                "language": "Kotlin",
+                "license": "MIT",
+                "last_commit": "2026-11-10T13:41:28Z",
+                "open_issues": 0,
+                "owner": "WafflingNinja",
+                "repo": "waffleboost",
+                "stars": 24,
+                "topics": [
+                  "adb",
+                  "android",
+                  "fps-boost",
+                  "game-booster",
+                  "jetpack-compose",
+                  "kotlin",
+                  "no-root",
+                  "performance",
+                  "roblox",
+                  "shizuku"
+                ]
+              },
+              "first_seen": "2026-11-11T15:32:46.141Z"
+            },
+            {
+              "node_type": "item",
               "title": "lac-tool",
               "description": "Manage maps, wallpapers, and screenshots for the game 'Los Angeles Crimes'",
               "children": [],
@@ -6182,7 +6214,7 @@
                 "id": 344576839,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T00:23:16Z",
+                "last_commit": "2026-12-01T19:02:05Z",
                 "open_issues": 2,
                 "owner": "aliernfrog",
                 "repo": "lac-tool",
@@ -6223,38 +6255,6 @@
                 ]
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
-            },
-            {
-              "node_type": "item",
-              "title": "WaffleBoost",
-              "description": "Free, open-source ADB game booster: 27 tweaks over wireless debugging, reverted when you stop playing. Optional Shizuku fallback (not yet tested on device).",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Free, open-source game booster for Android. No root, no PC, no ads. Runs ADB performance tweaks over wireless debugging and reverts them when you stop playing.",
-                "homepage": null,
-                "id": 1452715094,
-                "language": "Kotlin",
-                "license": "MIT",
-                "last_commit": "2026-11-10T13:41:28Z",
-                "open_issues": 0,
-                "owner": "WafflingNinja",
-                "repo": "waffleboost",
-                "stars": 19,
-                "topics": [
-                  "adb",
-                  "android",
-                  "fps-boost",
-                  "game-booster",
-                  "jetpack-compose",
-                  "kotlin",
-                  "no-root",
-                  "performance",
-                  "roblox",
-                  "shizuku"
-                ]
-              },
-              "first_seen": "2026-11-11T15:32:46.141Z"
             },
             {
               "node_type": "item",
@@ -6349,7 +6349,7 @@
                 "id": 1266087156,
                 "language": "Kotlin",
                 "license": null,
-                "last_commit": "2026-11-09T10:32:11Z",
+                "last_commit": "2026-12-01T14:00:06Z",
                 "open_issues": 0,
                 "owner": "QuyetGD-15",
                 "repo": "ADOFAI-Key-Viewer-Mobile",
@@ -6370,7 +6370,7 @@
                 "id": 1469582656,
                 "language": "Svelte",
                 "license": "MIT",
-                "last_commit": "2026-11-27T09:56:24Z",
+                "last_commit": "2026-12-01T17:36:30Z",
                 "open_issues": 0,
                 "owner": "Team-SolarEngine",
                 "repo": "solarlandroid",
@@ -6391,7 +6391,7 @@
                 "id": 1466756640,
                 "language": "Kotlin",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-25T10:38:35Z",
+                "last_commit": "2026-12-01T01:42:21Z",
                 "open_issues": 0,
                 "owner": "hinaaaq",
                 "repo": "FramePulse",
@@ -6431,7 +6431,7 @@
                 "open_issues": 197,
                 "owner": "keymapperorg",
                 "repo": "KeyMapper",
-                "stars": 2889,
+                "stars": 2892,
                 "topics": [
                   "accessibilityservice",
                   "android",
@@ -6469,7 +6469,7 @@
                 "open_issues": 14,
                 "owner": "BryceWG",
                 "repo": "BiBi-Keyboard",
-                "stars": 923,
+                "stars": 935,
                 "topics": [
                   "android-app",
                   "asr",
@@ -6497,8 +6497,8 @@
                 "id": 419952335,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T20:21:16Z",
-                "open_issues": 40,
+                "last_commit": "2026-12-01T19:06:12Z",
+                "open_issues": 41,
                 "owner": "Xtr126",
                 "repo": "XtMapper",
                 "stars": 466,
@@ -6528,7 +6528,7 @@
                 "open_issues": 7,
                 "owner": "palsoftware",
                 "repo": "pastiera",
-                "stars": 224,
+                "stars": 225,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -6608,11 +6608,11 @@
                 "id": 1261438162,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T16:59:31Z",
+                "last_commit": "2026-12-01T14:45:42Z",
                 "open_issues": 11,
                 "owner": "JoeGeC",
                 "repo": "joycon2android",
-                "stars": 92,
+                "stars": 93,
                 "topics": [
                   "android",
                   "bluetooth-low-energy",
@@ -6642,11 +6642,11 @@
                 "id": 1350960638,
                 "language": "Kotlin",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-09T00:01:53Z",
-                "open_issues": 20,
+                "last_commit": "2026-12-01T19:28:07Z",
+                "open_issues": 5,
                 "owner": "kinou-p",
                 "repo": "android-open-mapper",
-                "stars": 42,
+                "stars": 44,
                 "topics": [
                   "android",
                   "controller",
@@ -6746,8 +6746,8 @@
                 "id": 1321919762,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-11-10T16:57:57Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T22:44:10Z",
+                "open_issues": 1,
                 "owner": "EithonX",
                 "repo": "ButtonSilencer",
                 "stars": 2,
@@ -6783,11 +6783,11 @@
                 "id": 1101281251,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T19:55:19Z",
-                "open_issues": 134,
+                "last_commit": "2026-12-01T04:25:36Z",
+                "open_issues": 137,
                 "owner": "komi-store",
                 "repo": "komi-store",
-                "stars": 23008,
+                "stars": 23143,
                 "topics": [
                   "android",
                   "app-store",
@@ -6820,11 +6820,11 @@
                     "id": 1166691092,
                     "language": "Dart",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-30T20:04:09Z",
-                    "open_issues": 7,
+                    "last_commit": "2026-11-30T23:16:41Z",
+                    "open_issues": 8,
                     "owner": "bikram-agarwal",
                     "repo": "ObtainX",
-                    "stars": 1737,
+                    "stars": 1750,
                     "topics": [
                       "android",
                       "sideloading"
@@ -6848,7 +6848,7 @@
                     "open_issues": 7,
                     "owner": "cygnusx-1-org",
                     "repo": "Discoverium",
-                    "stars": 626,
+                    "stars": 627,
                     "topics": []
                   },
                   "first_seen": "2026-09-22T12:47:15.160Z"
@@ -6862,10 +6862,10 @@
                 "language": "Dart",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-23T20:00:26Z",
-                "open_issues": 393,
+                "open_issues": 394,
                 "owner": "ImranR98",
                 "repo": "Obtainium",
-                "stars": 22113,
+                "stars": 22175,
                 "topics": [
                   "android",
                   "apk",
@@ -6904,11 +6904,11 @@
                     "id": 1265469909,
                     "language": "Kotlin",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-30T20:08:48Z",
+                    "last_commit": "2026-12-02T00:31:48Z",
                     "open_issues": 5,
                     "owner": "Victor-root",
                     "repo": "Omnify",
-                    "stars": 120,
+                    "stars": 121,
                     "topics": [
                       "android",
                       "apk-installer",
@@ -6943,7 +6943,7 @@
                 "open_issues": 209,
                 "owner": "Droid-ify",
                 "repo": "client",
-                "stars": 7834,
+                "stars": 7843,
                 "topics": [
                   "android",
                   "android-application",
@@ -6967,11 +6967,11 @@
                 "id": 884278258,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T14:16:23Z",
-                "open_issues": 45,
+                "last_commit": "2026-12-02T04:11:13Z",
+                "open_issues": 43,
                 "owner": "wxxsfxyzm",
                 "repo": "InstallerX-Revived",
-                "stars": 7752,
+                "stars": 7779,
                 "topics": [
                   "android",
                   "apk",
@@ -7002,7 +7002,7 @@
                 "open_issues": 126,
                 "owner": "NeoApplications",
                 "repo": "Neo-Store",
-                "stars": 5775,
+                "stars": 5784,
                 "topics": [
                   "android",
                   "f-droid",
@@ -7024,11 +7024,11 @@
                 "id": 1105931398,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T19:20:24Z",
-                "open_issues": 72,
+                "last_commit": "2026-12-01T22:06:16Z",
+                "open_issues": 73,
                 "owner": "RookieEnough",
                 "repo": "Orion-Store",
-                "stars": 4490,
+                "stars": 4515,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -7049,7 +7049,7 @@
                 "open_issues": 5,
                 "owner": "Aefyr",
                 "repo": "SAI",
-                "stars": 4019,
+                "stars": 4021,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -7070,7 +7070,7 @@
                 "open_issues": 20,
                 "owner": "zacharee",
                 "repo": "InstallWithOptions",
-                "stars": 3493,
+                "stars": 3500,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -7088,10 +7088,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T03:13:45Z",
-                "open_issues": 25,
+                "open_issues": 29,
                 "owner": "pass-with-high-score",
                 "repo": "universal-installer",
-                "stars": 1869,
+                "stars": 1885,
                 "topics": [
                   "android",
                   "apkm-installer",
@@ -7122,7 +7122,7 @@
                 "open_issues": 20,
                 "owner": "mamiiblt",
                 "repo": "instafel",
-                "stars": 1286,
+                "stars": 1285,
                 "topics": [
                   "alpha",
                   "instagram",
@@ -7147,7 +7147,7 @@
                 "open_issues": 95,
                 "owner": "Tobi823",
                 "repo": "ffupdater",
-                "stars": 1115,
+                "stars": 1116,
                 "topics": [
                   "brave-browser",
                   "ffupdater",
@@ -7176,7 +7176,7 @@
                 "open_issues": 1,
                 "owner": "NikhilKain",
                 "repo": "vyxel-apps",
-                "stars": 1009,
+                "stars": 1013,
                 "topics": []
               },
               "first_seen": "2026-09-22T12:47:15.160Z"
@@ -7197,7 +7197,7 @@
                 "open_issues": 1,
                 "owner": "vvb2060",
                 "repo": "PackageInstaller",
-                "stars": 854,
+                "stars": 856,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -7218,7 +7218,7 @@
                 "open_issues": 6,
                 "owner": "timschneeb",
                 "repo": "ShizuStore",
-                "stars": 769,
+                "stars": 774,
                 "topics": [
                   "android",
                   "app-store",
@@ -7240,7 +7240,7 @@
                 "id": 720492308,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-28T10:35:10Z",
+                "last_commit": "2026-12-01T15:33:43Z",
                 "open_issues": 0,
                 "owner": "SanmerApps",
                 "repo": "PI",
@@ -7270,7 +7270,7 @@
                 "open_issues": 0,
                 "owner": "fcaronte",
                 "repo": "KingInstaller",
-                "stars": 683,
+                "stars": 686,
                 "topics": []
               },
               "first_seen": "2026-09-19T12:00:57.626Z"
@@ -7291,7 +7291,7 @@
                 "open_issues": 4,
                 "owner": "elhizazi1",
                 "repo": "ShizuCoreFetch",
-                "stars": 566,
+                "stars": 571,
                 "topics": [
                   "android",
                   "apk-manager",
@@ -7324,7 +7324,7 @@
                 "open_issues": 52,
                 "owner": "Nandanrmenon",
                 "repo": "florid",
-                "stars": 528,
+                "stars": 529,
                 "topics": [
                   "android",
                   "android-store",
@@ -7397,7 +7397,7 @@
                 "open_issues": 1,
                 "owner": "DmitryN71",
                 "repo": "apkupdater",
-                "stars": 132,
+                "stars": 133,
                 "topics": []
               },
               "first_seen": "2026-09-22T12:47:15.160Z"
@@ -7460,7 +7460,7 @@
                 "open_issues": 0,
                 "owner": "SysAdminDoc",
                 "repo": "LocalAndroidStore",
-                "stars": 33,
+                "stars": 35,
                 "topics": [
                   "android",
                   "android-app",
@@ -7526,11 +7526,11 @@
                 "id": 1315711042,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T01:25:33Z",
-                "open_issues": 437,
+                "last_commit": "2026-12-01T16:59:55Z",
+                "open_issues": 440,
                 "owner": "LSPosed",
                 "repo": "LSPrivilege",
-                "stars": 3401,
+                "stars": 3407,
                 "topics": []
               },
               "first_seen": "2026-10-02T14:02:42.914Z"
@@ -7547,11 +7547,11 @@
                 "id": 1301190105,
                 "language": "Dart",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T19:50:01Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T21:54:00Z",
+                "open_issues": 2,
                 "owner": "jxlarrea",
                 "repo": "kiosk-satellite",
-                "stars": 3126,
+                "stars": 3143,
                 "topics": [
                   "android",
                   "apk",
@@ -7593,7 +7593,7 @@
                 "open_issues": 4,
                 "owner": "ciddwd",
                 "repo": "overlay-translator",
-                "stars": 1453,
+                "stars": 1467,
                 "topics": [
                   "android",
                   "android-app",
@@ -7632,10 +7632,10 @@
                 "language": "Dart",
                 "license": "MIT",
                 "last_commit": "2026-11-30T13:42:01Z",
-                "open_issues": 6,
+                "open_issues": 7,
                 "owner": "iebb",
                 "repo": "NekokoLPA2",
-                "stars": 518,
+                "stars": 523,
                 "topics": [
                   "esim",
                   "euicc",
@@ -7682,7 +7682,7 @@
                 "open_issues": 2,
                 "owner": "yepgoryo",
                 "repo": "CaptureCap",
-                "stars": 200,
+                "stars": 201,
                 "topics": [
                   "android",
                   "recorder",
@@ -7729,10 +7729,10 @@
                 "language": "Kotlin",
                 "license": "MIT",
                 "last_commit": "2026-11-27T18:56:34Z",
-                "open_issues": 8,
+                "open_issues": 9,
                 "owner": "muhammadhaseebiqbal-dev",
                 "repo": "Screen-Recorder",
-                "stars": 181,
+                "stars": 183,
                 "topics": [
                   "opensource",
                   "opensourcescreenrecorder",
@@ -7759,10 +7759,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T16:26:10Z",
-                "open_issues": 13,
+                "open_issues": 12,
                 "owner": "Hexadecinull",
                 "repo": "VineOS",
-                "stars": 175,
+                "stars": 178,
                 "topics": [
                   "android",
                   "cpp",
@@ -7816,7 +7816,7 @@
                 "open_issues": 10,
                 "owner": "androidexpert35",
                 "repo": "AppBooster",
-                "stars": 133,
+                "stars": 134,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -7837,7 +7837,7 @@
                 "open_issues": 2,
                 "owner": "takusan23",
                 "repo": "OnStop2FinishAndRemoveTask",
-                "stars": 104,
+                "stars": 105,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -7909,7 +7909,7 @@
                 "open_issues": 1,
                 "owner": "hosizoraru",
                 "repo": "KeiOS",
-                "stars": 87,
+                "stars": 88,
                 "topics": [
                   "android",
                   "blue-archive",
@@ -7960,7 +7960,7 @@
                 "open_issues": 1,
                 "owner": "Order52",
                 "repo": "tinykit",
-                "stars": 57,
+                "stars": 58,
                 "topics": [
                   "adb",
                   "android",
@@ -8053,11 +8053,11 @@
                 "id": 1369692082,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-27T06:30:16Z",
+                "last_commit": "2026-12-01T14:35:02Z",
                 "open_issues": 10,
                 "owner": "wized2",
                 "repo": "Fern",
-                "stars": 35,
+                "stars": 36,
                 "topics": [
                   "android",
                   "android-app",
@@ -8094,7 +8094,7 @@
                 "open_issues": 0,
                 "owner": "izumisagirii",
                 "repo": "silent-alarm",
-                "stars": 30,
+                "stars": 31,
                 "topics": [
                   "alarm-clock",
                   "android",
@@ -8229,11 +8229,11 @@
                 "id": 509091576,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T04:55:25Z",
-                "open_issues": 433,
+                "last_commit": "2026-12-01T11:46:53Z",
+                "open_issues": 432,
                 "owner": "SagerNet",
                 "repo": "sing-box",
-                "stars": 40471,
+                "stars": 40507,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -8250,11 +8250,11 @@
                 "id": 644710160,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-30T19:58:50Z",
+                "last_commit": "2026-12-02T03:30:46Z",
                 "open_issues": 110,
                 "owner": "wgtunnel",
                 "repo": "android",
-                "stars": 3407,
+                "stars": 3412,
                 "topics": [
                   "amnezia-vpn",
                   "android",
@@ -8287,10 +8287,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-28T18:09:57Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "AhmetCanArslan",
                 "repo": "ShizuWall",
-                "stars": 2608,
+                "stars": 2615,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -8311,7 +8311,7 @@
                 "open_issues": 9,
                 "owner": "xtclovver",
                 "repo": "RKNHardering",
-                "stars": 1512,
+                "stars": 1513,
                 "topics": [
                   "rkn",
                   "rknhardering",
@@ -8340,7 +8340,7 @@
                 "open_issues": 21,
                 "owner": "unvoiddd",
                 "repo": "Dolphy-App",
-                "stars": 1096,
+                "stars": 1119,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -8357,11 +8357,11 @@
                 "id": 1085229493,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T13:47:20Z",
+                "last_commit": "2026-12-01T22:14:31Z",
                 "open_issues": 17,
                 "owner": "leekleak",
                 "repo": "traffic-light",
-                "stars": 955,
+                "stars": 964,
                 "topics": [
                   "android",
                   "data-usage",
@@ -8420,11 +8420,11 @@
                 "id": 895858847,
                 "language": "Kotlin",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T05:41:57Z",
+                "last_commit": "2026-12-01T13:40:14Z",
                 "open_issues": 19,
                 "owner": "supershadoe",
                 "repo": "delta",
-                "stars": 595,
+                "stars": 596,
                 "topics": [
                   "android",
                   "hotspot",
@@ -8449,7 +8449,7 @@
                 "open_issues": 2,
                 "owner": "dorumrr",
                 "repo": "de1984",
-                "stars": 532,
+                "stars": 534,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -8470,7 +8470,7 @@
                 "open_issues": 26,
                 "owner": "aunchagaonkar",
                 "repo": "NetworkSwitch",
-                "stars": 505,
+                "stars": 506,
                 "topics": [
                   "4g-5g",
                   "android",
@@ -8503,7 +8503,7 @@
                 "open_issues": 18,
                 "owner": "carlelieser",
                 "repo": "shizzi",
-                "stars": 372,
+                "stars": 381,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -8524,7 +8524,7 @@
                 "open_issues": 2,
                 "owner": "Khh-vu",
                 "repo": "wifi-password-manager",
-                "stars": 351,
+                "stars": 352,
                 "topics": [
                   "android",
                   "backup-tool",
@@ -8553,7 +8553,7 @@
                 "open_issues": 7,
                 "owner": "usamaiqb",
                 "repo": "network-scanner",
-                "stars": 289,
+                "stars": 293,
                 "topics": [
                   "android",
                   "fdroid",
@@ -8640,7 +8640,7 @@
                 "open_issues": 0,
                 "owner": "btsearch",
                 "repo": "bunnylock",
-                "stars": 194,
+                "stars": 205,
                 "topics": [
                   "5g",
                   "android",
@@ -8693,7 +8693,7 @@
                 "open_issues": 3,
                 "owner": "Dhangofa",
                 "repo": "NetToggle",
-                "stars": 90,
+                "stars": 91,
                 "topics": [
                   "5g-switch",
                   "android",
@@ -8739,8 +8739,8 @@
                 "id": 912434402,
                 "language": "Dart",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-27T10:14:59Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-01T14:10:50Z",
+                "open_issues": 1,
                 "owner": "DottoXD",
                 "repo": "NetManager",
                 "stars": 58,
@@ -8827,7 +8827,7 @@
                 "open_issues": 3,
                 "owner": "codegeasse1",
                 "repo": "hikari-adblock",
-                "stars": 44,
+                "stars": 45,
                 "topics": []
               },
               "first_seen": "2026-09-11T12:19:22.549Z"
@@ -9040,11 +9040,11 @@
                 "id": 1104751416,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T16:10:12Z",
-                "open_issues": 10,
+                "last_commit": "2026-12-02T00:18:15Z",
+                "open_issues": 12,
                 "owner": "MorpheApp",
                 "repo": "morphe-manager",
-                "stars": 11036,
+                "stars": 11089,
                 "topics": [
                   "android",
                   "apk",
@@ -9073,7 +9073,7 @@
                 "open_issues": 15,
                 "owner": "JingMatrix",
                 "repo": "LSPatch",
-                "stars": 4481,
+                "stars": 4487,
                 "topics": [
                   "android",
                   "lspatch",
@@ -9095,7 +9095,7 @@
                 "id": 1039585556,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-21T03:50:10Z",
+                "last_commit": "2026-12-01T16:49:43Z",
                 "open_issues": 20,
                 "owner": "7723mod",
                 "repo": "NPatch",
@@ -9120,11 +9120,11 @@
                 "id": 1075242574,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T20:14:51Z",
+                "last_commit": "2026-12-02T02:22:16Z",
                 "open_issues": 28,
                 "owner": "Jman-Github",
                 "repo": "Universal-Patch-Manager",
-                "stars": 1467,
+                "stars": 1472,
                 "topics": [
                   "android",
                   "apk",
@@ -9163,7 +9163,7 @@
                 "open_issues": 13,
                 "owner": "adil192",
                 "repo": "no_more_background",
-                "stars": 395,
+                "stars": 397,
                 "topics": [
                   "adb",
                   "android",
@@ -9208,10 +9208,10 @@
                 "language": "Kotlin",
                 "license": "Apache-2.0",
                 "last_commit": "2026-08-20T09:01:00Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "daisukiKaffuChino",
                 "repo": "RebootNya",
-                "stars": 302,
+                "stars": 303,
                 "topics": [
                   "adb",
                   "android",
@@ -9255,7 +9255,7 @@
                 "id": 1065206552,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T13:55:28Z",
+                "last_commit": "2026-12-01T14:25:23Z",
                 "open_issues": 3,
                 "owner": "mlm-games",
                 "repo": "BatStats",
@@ -9276,11 +9276,11 @@
                 "id": 1226277564,
                 "language": "Kotlin",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T19:58:17Z",
-                "open_issues": 42,
+                "last_commit": "2026-12-01T21:54:25Z",
+                "open_issues": 41,
                 "owner": "tswistak",
                 "repo": "Battery-Monitor",
-                "stars": 127,
+                "stars": 132,
                 "topics": [
                   "android",
                   "battery",
@@ -9332,8 +9332,8 @@
                 "id": 1305063593,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-16T10:52:29Z",
-                "open_issues": 26,
+                "last_commit": "2026-12-01T21:27:39Z",
+                "open_issues": 27,
                 "owner": "d4rken-org",
                 "repo": "amply",
                 "stars": 72,
@@ -9383,7 +9383,7 @@
                 "open_issues": 5,
                 "owner": "burakgon",
                 "repo": "stop",
-                "stars": 35,
+                "stars": 39,
                 "topics": [
                   "android",
                   "background-apps",
@@ -9472,7 +9472,7 @@
                 "open_issues": 0,
                 "owner": "ONDER1E",
                 "repo": "usbpdbs",
-                "stars": 19,
+                "stars": 20,
                 "topics": []
               },
               "first_seen": "2026-09-11T12:19:22.549Z"
@@ -9500,35 +9500,37 @@
             },
             {
               "node_type": "item",
-              "title": "PULSE // BATTERY",
-              "description": "Overnight per-app alarm-wakeup report with verified one-tap standby restrict and revert, plus wake lock and alarm diagnostics, Doze controls and APK backup",
+              "title": "BatteryWatch",
+              "description": "Shows what drains your battery from batterystats, monitors charging (rate, capacity, overheating) and applies reversible fixes; with Shizuku it restricts and force-stops apps directly. No internet permission.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Battery & Wakelock Doctor, with an integrated Backup Vault",
+                "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
                 "homepage": null,
-                "id": 1420550342,
+                "id": 1472380680,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-10-16T03:51:24Z",
-                "open_issues": 1,
-                "owner": "privshell",
-                "repo": "pulse-battery",
-                "stars": 10,
+                "last_commit": "2026-11-25T22:35:16Z",
+                "open_issues": 3,
+                "owner": "FoxSoftware-code",
+                "repo": "BatteryWatch",
+                "stars": 6,
                 "topics": [
+                  "adb",
                   "android",
+                  "android-app",
                   "battery",
-                  "charger",
-                  "doze",
-                  "modules",
-                  "open-source",
-                  "root",
-                  "shevery",
-                  "shizuku",
-                  "xiaomi"
+                  "battery-life",
+                  "battery-monitor",
+                  "battery-saver",
+                  "batterystats",
+                  "jetpack-compose",
+                  "kotlin",
+                  "oneplus",
+                  "shizuku"
                 ]
               },
-              "first_seen": "2026-10-17T11:43:08.818Z"
+              "first_seen": "2026-11-26T17:51:23.476Z"
             },
             {
               "node_type": "item",
@@ -9553,37 +9555,24 @@
             },
             {
               "node_type": "item",
-              "title": "BatteryWatch",
-              "description": "Shows what drains your battery from batterystats, monitors charging (rate, capacity, overheating) and applies reversible fixes; with Shizuku it restricts and force-stops apps directly. No internet permission.",
+              "title": "ShizuPulse",
+              "description": "Power and performance profile manager using Shizuku for battery saver, fixed performance mode, refresh rate, animation scales, cached-app freezer, and per-app game/standby controls.",
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
+                "description": "Android Shizuku power, refresh-rate, and performance profile manager",
                 "homepage": null,
-                "id": 1472380680,
+                "id": 1475721971,
                 "language": "Kotlin",
-                "license": "MIT",
-                "last_commit": "2026-11-25T22:35:16Z",
-                "open_issues": 3,
-                "owner": "FoxSoftware-code",
-                "repo": "BatteryWatch",
-                "stars": 5,
-                "topics": [
-                  "adb",
-                  "android",
-                  "android-app",
-                  "battery",
-                  "battery-life",
-                  "battery-monitor",
-                  "battery-saver",
-                  "batterystats",
-                  "jetpack-compose",
-                  "kotlin",
-                  "oneplus",
-                  "shizuku"
-                ]
+                "license": "GPL-3.0",
+                "last_commit": "2026-11-28T15:32:14Z",
+                "open_issues": 0,
+                "owner": "aianime0012-coder",
+                "repo": "shizupulse",
+                "stars": 4,
+                "topics": []
               },
-              "first_seen": "2026-11-26T17:51:23.476Z"
+              "first_seen": "2026-11-29T16:27:20.805Z"
             },
             {
               "node_type": "item",
@@ -9605,27 +9594,6 @@
                 "topics": []
               },
               "first_seen": "2026-09-11T12:19:22.549Z"
-            },
-            {
-              "node_type": "item",
-              "title": "ShizuPulse",
-              "description": "Power and performance profile manager using Shizuku for battery saver, fixed performance mode, refresh rate, animation scales, cached-app freezer, and per-app game/standby controls.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Android Shizuku power, refresh-rate, and performance profile manager",
-                "homepage": null,
-                "id": 1475721971,
-                "language": "Kotlin",
-                "license": "GPL-3.0",
-                "last_commit": "2026-11-28T15:32:14Z",
-                "open_issues": 0,
-                "owner": "aianime0012-coder",
-                "repo": "shizupulse",
-                "stars": 3,
-                "topics": []
-              },
-              "first_seen": "2026-11-29T16:27:20.805Z"
             }
           ],
           "description": null,
@@ -9650,7 +9618,7 @@
                 "open_issues": 64,
                 "owner": "deltazefiro",
                 "repo": "Amarok-Hider",
-                "stars": 3361,
+                "stars": 3365,
                 "topics": [
                   "android",
                   "android-application",
@@ -9673,11 +9641,11 @@
                 "id": 1070281089,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T17:57:29Z",
+                "last_commit": "2026-12-02T04:16:23Z",
                 "open_issues": 20,
                 "owner": "Monica-Pass",
                 "repo": "Monica",
-                "stars": 1294,
+                "stars": 1299,
                 "topics": [
                   "android",
                   "authenticator",
@@ -9731,7 +9699,7 @@
                 "open_issues": 115,
                 "owner": "aload0",
                 "repo": "AppLock",
-                "stars": 916,
+                "stars": 917,
                 "topics": [
                   "android",
                   "app-locker",
@@ -9782,7 +9750,7 @@
                 "open_issues": 1,
                 "owner": "bakad3v",
                 "repo": "Android-AntiForensic-Tools",
-                "stars": 217,
+                "stars": 218,
                 "topics": [
                   "android",
                   "antiforensics",
@@ -9807,7 +9775,7 @@
                 "open_issues": 2,
                 "owner": "1zumiii",
                 "repo": "AppOpsNext",
-                "stars": 196,
+                "stars": 197,
                 "topics": []
               },
               "first_seen": "2026-09-19T12:00:57.626Z"
@@ -9828,7 +9796,7 @@
                 "open_issues": 1,
                 "owner": "phsycologicalFudge",
                 "repo": "AvarionX-Android-Antivirus",
-                "stars": 99,
+                "stars": 100,
                 "topics": []
               },
               "first_seen": "2026-09-19T12:00:57.626Z"
@@ -9936,10 +9904,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-28T05:42:59Z",
-                "open_issues": 78,
+                "open_issues": 83,
                 "owner": "curbox-app",
                 "repo": "curbox-android",
-                "stars": 1620,
+                "stars": 1624,
                 "topics": [
                   "android",
                   "app-blocker",
@@ -9970,7 +9938,7 @@
                 "open_issues": 43,
                 "owner": "shrimqy",
                 "repo": "Sefirah-Android",
-                "stars": 1016,
+                "stars": 1018,
                 "topics": [
                   "android",
                   "clean-architecture",
@@ -10000,8 +9968,8 @@
                 "id": 313314343,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-27T14:23:25Z",
-                "open_issues": 43,
+                "last_commit": "2026-12-01T15:56:40Z",
+                "open_issues": 44,
                 "owner": "flxapps",
                 "repo": "DetoxDroid",
                 "stars": 576,
@@ -10051,7 +10019,7 @@
                 "open_issues": 4,
                 "owner": "1812z",
                 "repo": "HyperCopy",
-                "stars": 208,
+                "stars": 209,
                 "topics": [
                   "android",
                   "miuix",
@@ -10077,7 +10045,7 @@
                 "open_issues": 15,
                 "owner": "anasvhora284",
                 "repo": "input-leaf",
-                "stars": 80,
+                "stars": 81,
                 "topics": [
                   "android-app",
                   "android-client",
@@ -10107,12 +10075,12 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": "Unified Android utility dashboard — fast UPI/PayPal collection, WhatsApp direct chat & Instagram shortcuts",
-                "homepage": "https://quickdash.balajitechlab.com/",
+                "description": "Unified Android utility dashboard — instant UPI QR, direct WhatsApp chat without saving numbers, QR scanner, and rapid shortcuts.",
+                "homepage": "https://quickdash.balajitechlabs.com/",
                 "id": 1298213871,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T13:56:38Z",
+                "last_commit": "2026-12-01T12:53:04Z",
                 "open_issues": 0,
                 "owner": "Balajitechlabs",
                 "repo": "quickdash",
@@ -10145,7 +10113,7 @@
                 "open_issues": 1,
                 "owner": "saroo98",
                 "repo": "cliphistory-android",
-                "stars": 29,
+                "stars": 31,
                 "topics": []
               },
               "first_seen": "2026-11-09T17:44:55.211Z"
@@ -10166,7 +10134,7 @@
                 "open_issues": 1,
                 "owner": "character-flat",
                 "repo": "Blink",
-                "stars": 25,
+                "stars": 26,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -10194,7 +10162,7 @@
                 "open_issues": 12,
                 "owner": "karasevm",
                 "repo": "PrivateDNSAndroid",
-                "stars": 1079,
+                "stars": 1080,
                 "topics": [
                   "android",
                   "android-quicksettings",
@@ -10221,7 +10189,7 @@
                 "open_issues": 16,
                 "owner": "RBN-Apps",
                 "repo": "Quick-Tile-Settings",
-                "stars": 470,
+                "stars": 471,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -10271,7 +10239,7 @@
                 "open_issues": 5,
                 "owner": "ELowry",
                 "repo": "DNSToggle",
-                "stars": 178,
+                "stars": 179,
                 "topics": [
                   "android-app",
                   "android-tv",
@@ -10369,7 +10337,7 @@
                 "open_issues": 0,
                 "owner": "Mygod",
                 "repo": "DataSimTile",
-                "stars": 65,
+                "stars": 66,
                 "topics": [
                   "android",
                   "dual-sim",
@@ -10412,7 +10380,7 @@
                 "id": 1310118673,
                 "language": "Kotlin",
                 "license": "MIT",
-                "last_commit": "2026-11-29T11:57:49Z",
+                "last_commit": "2026-12-02T03:52:16Z",
                 "open_issues": 0,
                 "owner": "jehan593",
                 "repo": "tooler",
@@ -10469,11 +10437,11 @@
                 "id": 684744357,
                 "language": "Kotlin",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-26T12:10:56Z",
-                "open_issues": 44,
+                "last_commit": "2026-12-02T01:51:27Z",
+                "open_issues": 42,
                 "owner": "samolego",
                 "repo": "Canta",
-                "stars": 7956,
+                "stars": 8003,
                 "topics": [
                   "android",
                   "app-manager",
@@ -10500,7 +10468,7 @@
                 "open_issues": 183,
                 "owner": "aistra0528",
                 "repo": "Hail",
-                "stars": 7557,
+                "stars": 7583,
                 "topics": [
                   "android",
                   "android-application",
@@ -10526,10 +10494,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2025-04-24T14:46:04Z",
-                "open_issues": 748,
+                "open_issues": 751,
                 "owner": "oasisfeng",
                 "repo": "island",
-                "stars": 4018,
+                "stars": 4017,
                 "topics": [
                   "android"
                 ]
@@ -10548,11 +10516,11 @@
                 "id": 115417337,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T20:03:15Z",
-                "open_issues": 17,
+                "last_commit": "2026-12-02T02:49:21Z",
+                "open_issues": 14,
                 "owner": "lihenggui",
                 "repo": "blocker",
-                "stars": 2522,
+                "stars": 2532,
                 "topics": [
                   "android",
                   "compose",
@@ -10578,7 +10546,7 @@
                 "open_issues": 11,
                 "owner": "MMRLApp",
                 "repo": "MMRL",
-                "stars": 2283,
+                "stars": 2287,
                 "topics": [
                   "android",
                   "apatch",
@@ -10604,7 +10572,7 @@
                 "id": 345422733,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T06:06:54Z",
+                "last_commit": "2026-12-01T19:48:36Z",
                 "open_issues": 1,
                 "owner": "Hamza417",
                 "repo": "Inure",
@@ -10648,7 +10616,7 @@
                 "open_issues": 35,
                 "owner": "DUpdateSystem",
                 "repo": "UpgradeAll",
-                "stars": 1361,
+                "stars": 1362,
                 "topics": [
                   "android",
                   "kotlin",
@@ -10674,7 +10642,7 @@
                 "open_issues": 76,
                 "owner": "SmartPack",
                 "repo": "PackageManager",
-                "stars": 881,
+                "stars": 883,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -10691,11 +10659,11 @@
                 "id": 919436363,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T15:37:23Z",
+                "last_commit": "2026-12-01T14:48:05Z",
                 "open_issues": 18,
                 "owner": "trinadhthatakula",
                 "repo": "Thor",
-                "stars": 678,
+                "stars": 679,
                 "topics": [
                   "android-application",
                   "androidappmanager",
@@ -10722,10 +10690,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-30T15:34:10Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "BugeStudioTeam",
                 "repo": "Buge-App-Manager",
-                "stars": 368,
+                "stars": 372,
                 "topics": [
                   "android",
                   "app-manager",
@@ -10756,7 +10724,7 @@
                 "id": 102365217,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T09:23:05Z",
+                "last_commit": "2026-12-01T16:27:12Z",
                 "open_issues": 35,
                 "owner": "FreezeYou",
                 "repo": "FreezeYou",
@@ -10786,10 +10754,10 @@
                 "language": "Java",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-22T20:15:45Z",
-                "open_issues": 67,
+                "open_issues": 69,
                 "owner": "SysAdminDoc",
                 "repo": "AppManagerNG",
-                "stars": 220,
+                "stars": 221,
                 "topics": [
                   "adb",
                   "android",
@@ -10822,7 +10790,7 @@
                 "open_issues": 9,
                 "owner": "zenithblue-oss",
                 "repo": "mkm",
-                "stars": 204,
+                "stars": 205,
                 "topics": []
               },
               "first_seen": "2026-09-11T12:19:22.549Z"
@@ -10892,7 +10860,7 @@
                 "open_issues": 1,
                 "owner": "Bingblop",
                 "repo": "ADB-Root-Toolbox",
-                "stars": 160,
+                "stars": 164,
                 "topics": [
                   "adb-shizuku-wireless-root",
                   "ai-agent-tools",
@@ -10991,6 +10959,35 @@
             },
             {
               "node_type": "item",
+              "title": "DroidUtility",
+              "description": "Non-root utility suite for debloating, system tweaks and privileged shell execution through Shizuku, aimed at mobile-only developers.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "An all-in-one non-root Android utility suite featuring a native Ghostty-powered interactive terminal, app debloater, and system tweaks. Powered by Shizuku and designed for mobile-only developers.",
+                "homepage": "https://droidutility.github.io/",
+                "id": 1289474150,
+                "language": "Kotlin",
+                "license": "MIT",
+                "last_commit": "2026-10-31T19:24:15Z",
+                "open_issues": 5,
+                "owner": "DroidUtility",
+                "repo": "DroidUtility",
+                "stars": 41,
+                "topics": [
+                  "android",
+                  "app",
+                  "droid",
+                  "droidutility",
+                  "html",
+                  "koltin",
+                  "utilty"
+                ]
+              },
+              "first_seen": "2026-09-19T12:00:57.626Z"
+            },
+            {
+              "node_type": "item",
               "title": "CloneSpace",
               "description": "App cloner and isolated multi-user workspace powered by Shizuku that runs extra copies of apps in separate profiles without duplicating APKs or needing a PC.",
               "children": [],
@@ -11019,35 +11016,6 @@
             },
             {
               "node_type": "item",
-              "title": "DroidUtility",
-              "description": "Non-root utility suite for debloating, system tweaks and privileged shell execution through Shizuku, aimed at mobile-only developers.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "An all-in-one non-root Android utility suite featuring a native Ghostty-powered interactive terminal, app debloater, and system tweaks. Powered by Shizuku and designed for mobile-only developers.",
-                "homepage": "https://droidutility.github.io/",
-                "id": 1289474150,
-                "language": "Kotlin",
-                "license": "MIT",
-                "last_commit": "2026-10-31T19:24:15Z",
-                "open_issues": 5,
-                "owner": "DroidUtility",
-                "repo": "DroidUtility",
-                "stars": 40,
-                "topics": [
-                  "android",
-                  "app",
-                  "droid",
-                  "droidutility",
-                  "html",
-                  "koltin",
-                  "utilty"
-                ]
-              },
-              "first_seen": "2026-09-19T12:00:57.626Z"
-            },
-            {
-              "node_type": "item",
               "title": "CloneCat",
               "description": "Clone and manage apps across work profile, private space, dual apps, and secondary users with home screen shortcuts",
               "children": [],
@@ -11062,7 +11030,7 @@
                 "open_issues": 1,
                 "owner": "AhmetCanArslan",
                 "repo": "CloneCat",
-                "stars": 35,
+                "stars": 36,
                 "topics": []
               },
               "first_seen": "2026-09-08T12:15:30.396Z"
@@ -11083,42 +11051,10 @@
                 "open_issues": 0,
                 "owner": "Horizen5",
                 "repo": "Appslim",
-                "stars": 16,
+                "stars": 17,
                 "topics": []
               },
               "first_seen": "2026-09-19T12:00:57.626Z"
-            },
-            {
-              "node_type": "item",
-              "title": "VOID // APPS",
-              "description": "Shizuku app manager: suspend, disable, debloat presets, permissions and AppOps, autostart, per-app network block, APK/XAPK installer and cleaner. Every change is read back from Android",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "PowerFull app-manager & Firewall & permission manager with a lot of features.",
-                "homepage": null,
-                "id": 1419889898,
-                "language": "Kotlin",
-                "license": "MIT",
-                "last_commit": "2026-10-17T21:35:36Z",
-                "open_issues": 1,
-                "owner": "privshell",
-                "repo": "void-apps",
-                "stars": 16,
-                "topics": [
-                  "app-manager",
-                  "appops",
-                  "auto-start",
-                  "debloater",
-                  "firewall",
-                  "freeze",
-                  "installer",
-                  "notifications",
-                  "permission-manager",
-                  "process-manager"
-                ]
-              },
-              "first_seen": "2026-10-17T11:43:08.818Z"
             },
             {
               "node_type": "item",
@@ -11181,11 +11117,11 @@
                 "id": 945282607,
                 "language": "C++",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-20T06:14:35Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-01T10:24:36Z",
+                "open_issues": 5,
                 "owner": "RohitKushvaha01",
                 "repo": "TaskManager",
-                "stars": 724,
+                "stars": 728,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -11243,7 +11179,7 @@
                     "open_issues": 1,
                     "owner": "northmendo",
                     "repo": "Appzuku",
-                    "stars": 216,
+                    "stars": 217,
                     "topics": [
                       "android",
                       "app-killer",
@@ -11273,7 +11209,7 @@
                 "open_issues": 19,
                 "owner": "YasserNull",
                 "repo": "shappky",
-                "stars": 663,
+                "stars": 667,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -11294,7 +11230,7 @@
                 "open_issues": 8,
                 "owner": "biplobsd",
                 "repo": "running_services_monitor",
-                "stars": 493,
+                "stars": 494,
                 "topics": [
                   "android",
                   "f-droid",
@@ -11330,7 +11266,7 @@
                 "open_issues": 2,
                 "owner": "troikoss",
                 "repo": "Pensum",
-                "stars": 245,
+                "stars": 248,
                 "topics": [
                   "android",
                   "desktop-mode",
@@ -11353,7 +11289,7 @@
                 "language": "Kotlin",
                 "license": "MIT",
                 "last_commit": "2026-10-25T18:56:47Z",
-                "open_issues": 4,
+                "open_issues": 3,
                 "owner": "cicerothoma",
                 "repo": "memhogs-android",
                 "stars": 193,
@@ -11379,8 +11315,8 @@
                 "id": 1205461173,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T19:21:00Z",
-                "open_issues": 18,
+                "last_commit": "2026-12-02T01:54:46Z",
+                "open_issues": 6,
                 "owner": "Rve27",
                 "repo": "RvSystem-Monitor",
                 "stars": 191,
@@ -11412,7 +11348,7 @@
                 "open_issues": 1,
                 "owner": "dedeadend",
                 "repo": "KillMyApps",
-                "stars": 137,
+                "stars": 139,
                 "topics": [
                   "android",
                   "app-killer",
@@ -11464,7 +11400,7 @@
                 "id": 1408755696,
                 "language": "Kotlin",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-30T20:23:04Z",
+                "last_commit": "2026-12-01T19:41:08Z",
                 "open_issues": 2,
                 "owner": "xUmutKx",
                 "repo": "Pulse",
@@ -11586,11 +11522,11 @@
                 "id": 1162195268,
                 "language": "Kotlin",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-30T19:53:33Z",
-                "open_issues": 41,
+                "last_commit": "2026-12-02T01:47:09Z",
+                "open_issues": 36,
                 "owner": "GlassHaven",
                 "repo": "Haven",
-                "stars": 1533,
+                "stars": 1537,
                 "topics": []
               },
               "first_seen": "2026-08-28T19:33:53.920Z"
@@ -11612,11 +11548,11 @@
                     "id": 747412989,
                     "language": "Kotlin",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-30T18:16:23Z",
-                    "open_issues": 33,
+                    "last_commit": "2026-12-01T17:53:26Z",
+                    "open_issues": 34,
                     "owner": "DP-Hridayan",
                     "repo": "aShellYou",
-                    "stars": 2690,
+                    "stars": 2697,
                     "topics": [
                       "adb",
                       "android",
@@ -11658,10 +11594,10 @@
                     "language": "Kotlin",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-30T15:22:28Z",
-                    "open_issues": 14,
+                    "open_issues": 8,
                     "owner": "Thor-Wayfinder",
                     "repo": "thor-wayfinder",
-                    "stars": 237,
+                    "stars": 241,
                     "topics": [
                       "android",
                       "ayn",
@@ -11709,7 +11645,7 @@
                     "open_issues": 3,
                     "owner": "pth2000",
                     "repo": "ThorVolumeLink",
-                    "stars": 52,
+                    "stars": 57,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:33:53.920Z"
@@ -11829,7 +11765,7 @@
                     "open_issues": 22,
                     "owner": "kyujin-cho",
                     "repo": "pixel-volte-patch",
-                    "stars": 3136,
+                    "stars": 3139,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:33:53.920Z"
@@ -11850,7 +11786,7 @@
                     "open_issues": 230,
                     "owner": "ryfineZ",
                     "repo": "carrier-ims-for-pixel",
-                    "stars": 2182,
+                    "stars": 2193,
                     "topics": [
                       "5g-plus",
                       "carrierconfig",
@@ -11880,7 +11816,7 @@
                     "open_issues": 3,
                     "owner": "Pixel-Tailor-CN",
                     "repo": "TensorIMS",
-                    "stars": 726,
+                    "stars": 728,
                     "topics": [
                       "google",
                       "google-pixel",
@@ -11911,7 +11847,7 @@
                     "open_issues": 32,
                     "owner": "alex193a",
                     "repo": "Root-My-Pixel",
-                    "stars": 530,
+                    "stars": 531,
                     "topics": [
                       "cve",
                       "exploit",
@@ -11939,7 +11875,7 @@
                     "open_issues": 18,
                     "owner": "DhananjayBhosale",
                     "repo": "hilight-studio",
-                    "stars": 391,
+                    "stars": 392,
                     "topics": [
                       "adb",
                       "android",
@@ -12010,7 +11946,7 @@
                     "open_issues": 0,
                     "owner": "barrylk",
                     "repo": "Pixel-IMS-5G",
-                    "stars": 93,
+                    "stars": 95,
                     "topics": [
                       "5g",
                       "android",
@@ -12125,10 +12061,10 @@
                     "language": "Kotlin",
                     "license": "Apache-2.0",
                     "last_commit": "2026-09-03T03:21:42Z",
-                    "open_issues": 688,
+                    "open_issues": 690,
                     "owner": "BuSung-dev",
                     "repo": "Root-My-Galaxy",
-                    "stars": 1698,
+                    "stars": 1702,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:33:53.920Z"
@@ -12170,7 +12106,7 @@
                     "open_issues": 19,
                     "owner": "joeconsorti",
                     "repo": "duo-fold-live",
-                    "stars": 185,
+                    "stars": 187,
                     "topics": []
                   },
                   "first_seen": "2026-10-02T14:02:42.914Z"
@@ -12402,7 +12338,7 @@
                     "open_issues": 3,
                     "owner": "dingwen07",
                     "repo": "hyperos-fcm-fix",
-                    "stars": 203,
+                    "stars": 204,
                     "topics": []
                   },
                   "first_seen": "2026-09-08T12:15:30.396Z"
@@ -12423,7 +12359,7 @@
                     "open_issues": 11,
                     "owner": "qhy040404",
                     "repo": "FxxkMIUIAd",
-                    "stars": 197,
+                    "stars": 196,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T19:33:53.920Z"
@@ -12461,11 +12397,11 @@
                     "id": 1195159639,
                     "language": "Kotlin",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-28T13:35:00Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-12-01T15:37:04Z",
+                    "open_issues": 3,
                     "owner": "wxxsfxyzm",
                     "repo": "IslandRecorder",
-                    "stars": 137,
+                    "stars": 138,
                     "topics": []
                   },
                   "first_seen": "2026-09-11T12:19:22.549Z"
@@ -12486,7 +12422,7 @@
                     "open_issues": 2,
                     "owner": "Enki013",
                     "repo": "hyperosunfcker",
-                    "stars": 131,
+                    "stars": 136,
                     "topics": [
                       "adb",
                       "android",
@@ -12547,7 +12483,7 @@
                     "open_issues": 0,
                     "owner": "GloriousApps",
                     "repo": "HyperOS-MTZ-Studio",
-                    "stars": 41,
+                    "stars": 42,
                     "topics": [
                       "android",
                       "hyperos",
@@ -12580,7 +12516,7 @@
                     "open_issues": 0,
                     "owner": "BlizzardAn225",
                     "repo": "HyperOS3ScrollSetter",
-                    "stars": 29,
+                    "stars": 30,
                     "topics": [
                       "hyperos",
                       "hyperos-3",
@@ -12608,7 +12544,7 @@
                     "open_issues": 0,
                     "owner": "tgvdufuture",
                     "repo": "Aura",
-                    "stars": 27,
+                    "stars": 28,
                     "topics": [
                       "android",
                       "custom-led",
@@ -12663,7 +12599,7 @@
                     "open_issues": 0,
                     "owner": "Halo0sama",
                     "repo": "CodecTweaker",
-                    "stars": 2,
+                    "stars": 3,
                     "topics": [
                       "a2dp",
                       "android",
@@ -12771,7 +12707,7 @@
                     "language": "Kotlin",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-30T16:30:11Z",
-                    "open_issues": 14,
+                    "open_issues": 15,
                     "owner": "panel-assistant",
                     "repo": "android",
                     "stars": 77,
@@ -12837,27 +12773,6 @@
                 },
                 {
                   "node_type": "item",
-                  "title": "MindControl",
-                  "description": "Hardware button remapper and AOD toolkit for the iKKO MindOne that monitors physical keys through Shizuku getevent, with a root fallback.",
-                  "children": [],
-                  "repo_info": {
-                    "archived": false,
-                    "description": null,
-                    "homepage": null,
-                    "id": 1228939759,
-                    "language": "Kotlin",
-                    "license": null,
-                    "last_commit": "2026-10-24T18:42:44Z",
-                    "open_issues": 1,
-                    "owner": "Dinico414",
-                    "repo": "MindControl",
-                    "stars": 21,
-                    "topics": []
-                  },
-                  "first_seen": "2026-09-19T12:00:57.626Z"
-                },
-                {
-                  "node_type": "item",
                   "title": "flipx",
                   "description": "Routes the home button to different launchers based on Anbernic RG Rotate hinge state",
                   "children": [],
@@ -12879,6 +12794,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "MindControl",
+                  "description": "Hardware button remapper and AOD toolkit for the iKKO MindOne that monitors physical keys through Shizuku getevent, with a root fallback.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": null,
+                    "homepage": null,
+                    "id": 1228939759,
+                    "language": "Kotlin",
+                    "license": null,
+                    "last_commit": "2026-10-24T18:42:44Z",
+                    "open_issues": 1,
+                    "owner": "Dinico414",
+                    "repo": "MindControl",
+                    "stars": 20,
+                    "topics": []
+                  },
+                  "first_seen": "2026-09-19T12:00:57.626Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "Calibrate-SoC",
                   "description": "SoC tuner, monitor and benchmark suite for Android gaming handhelds with goal-seeking governor and live HUD.",
                   "children": [],
@@ -12889,7 +12825,7 @@
                     "id": 1257672110,
                     "language": "Kotlin",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T15:21:29Z",
+                    "last_commit": "2026-12-01T22:33:26Z",
                     "open_issues": 2,
                     "owner": "mayusi",
                     "repo": "Calibrate-SoC",
@@ -13013,10 +12949,10 @@
                 "language": "Java",
                 "license": "MIT",
                 "last_commit": "2026-11-19T11:30:40Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "RikkaApps",
                 "repo": "Shizuku-API",
-                "stars": 2857,
+                "stars": 2862,
                 "topics": [
                   "android",
                   "shizuku"
@@ -13061,7 +12997,7 @@
                 "open_issues": 0,
                 "owner": "d4rken-org",
                 "repo": "porter-api",
-                "stars": 12,
+                "stars": 13,
                 "topics": []
               },
               "first_seen": "2026-09-19T12:00:57.626Z"
@@ -13248,7 +13184,7 @@
                 "open_issues": 1,
                 "owner": "priv-kit",
                 "repo": "priv-kit",
-                "stars": 30,
+                "stars": 32,
                 "topics": [
                   "adb",
                   "android",
@@ -13399,7 +13335,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T20:27:57.226Z",
+    "last_updated": "2026-12-02T04:53:40.298Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of awesome Android apps making use of Shizuku",
@@ -13408,10 +13344,10 @@
       "language": "Python",
       "license": "NOASSERTION",
       "last_commit": "2026-11-29T18:47:30Z",
-      "open_issues": 7,
+      "open_issues": 8,
       "owner": "timschneeb",
       "repo": "awesome-shizuku",
-      "stars": 11083,
+      "stars": 11092,
       "topics": [
         "adb",
         "android",
